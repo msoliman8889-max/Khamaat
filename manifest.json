@@ -3,7 +3,7 @@
   "name": "خامات - بنشتري خاماتك بالكيلو",
   "short_name": "خامات",
   "description": "صوّر البلاستيك والكرتون والكانز والألومنيوم، ابعت مكانك في إسكندرية، وإحنا نيجي نستلمها ونشتريها بالكيلو.",
-  "x_endpoint": "",
+  "x_endpoint": "https://script.google.com/macros/s/AKfycbxgPpVZM8Jk-c7cgC9p6pxbGS3Vtt-M7DfMz16nXtOt-9Zan_Em4O4NaFaenm0ili0/exec",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./?src=app",
