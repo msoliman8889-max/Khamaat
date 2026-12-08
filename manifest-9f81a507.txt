@@ -1,0 +1,35 @@
+{
+  "id": "/Khamaat/",
+  "name": "خامات - بنشتري خاماتك بالكيلو",
+  "short_name": "خامات",
+  "description": "صوّر البلاستيك والكرتون والكانز والألومنيوم، ابعت مكانك في إسكندرية، وإحنا نيجي نستلمها ونشتريها بالكيلو.",
+  "x_endpoint": "",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./?src=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f4",
+  "theme_color": "#0f5132",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
