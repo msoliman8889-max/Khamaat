@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.khamaat.app",
+      "sha256_cert_fingerprints": [
+        "C5:FB:65:9A:88:C1:9C:80:4D:36:4A:F9:78:06:CE:90:97:5E:3C:5A:2F:14:5C:0B:97:0A:65:52:5F:40:9F:EA"
+      ]
+    }
+  }
+]
